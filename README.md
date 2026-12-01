@@ -11,4 +11,4 @@ python hw2.py
 
 图片来源：[OpenCV 示例图片](https://github.com/opencv/opencv/blob/4.x/samples/data/sudoku.png)。
 
-学习过程由 AI 辅助（包括代码编写与实验整理）。
+本作业使用 AI 辅助完成。
