@@ -1,4 +1,4 @@
-# HW2 图像滤波
+# HW2 图像滤波 蒋松锡
 
 Ubuntu (WSL) 已安装 OpenCV 5.1.0，实验在 Windows Python 3.10 下运行。
 
